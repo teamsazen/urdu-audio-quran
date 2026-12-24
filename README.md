@@ -135,4 +135,4 @@ Corrections, tested fixes and clear improvements are welcome. Please read
 
 [Rafeeq - Quran & Prayer Times](https://github.com/teamsazen/rafeeq) ·
 [Asma'ul Husna: 99 Names](https://github.com/teamsazen/asmaulhusna) ·
-[Fajr Buddy: Missions Alarm](https://github.com/teamsazen/fajrbuddy)
+[FajrBuddy: Mission Alarms](https://github.com/teamsazen/fajrbuddy)
