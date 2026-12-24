@@ -3,7 +3,22 @@
   <h1>Urdu Audio Quran</h1>
   <p>Listen to the Urdu translation of the Holy Quran and read every word as it is spoken.<br>All 114 surahs, offline, free and with no ads.</p>
   <p><a href="https://play.google.com/store/apps/details?id=com.sazen.urdu.audio.quran.transcribed.shamshad.ali.khan"><img src=".github/readme/google-play.svg" alt="Google Play" width="220" height="60"></a></p>
+  <p>
+    <a href="https://urduquran.teamsazen.com"><img src="https://img.shields.io/badge/website-urduquran.teamsazen.com-0F6B4F" alt="Website"></a>
+    <img src="https://img.shields.io/badge/Android-9%2B-3DDC84?logo=android&logoColor=white" alt="Android 9 and up">
+    <img src="https://img.shields.io/badge/Flutter-Android%20%26%20iOS-02569B?logo=flutter&logoColor=white" alt="Built with Flutter for Android and iOS">
+    <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT License"></a>
+  </p>
+  <p>
+    <a href="#features">Features</a> ·
+    <a href="#how-it-works">How it works</a> ·
+    <a href="#build">Build</a> ·
+    <a href="#audio-and-text">Audio and text</a> ·
+    <a href="#contributing">Contributing</a>
+  </p>
 </div>
+
+<p align="center" dir="rtl">قرآن مجید کا اردو ترجمہ سنیں، اور ہر لفظ ساتھ ساتھ پڑھیں۔</p>
 
 <p align="center">
   <img src=".github/readme/home-light.png" alt="Home in light mode" width="24%">
@@ -24,6 +39,46 @@
 - **Calm backgrounds** with their own soft sound
 - **Listening insights**: time, streaks and most listened surahs
 - **Light and dark themes**, and adjustable Nastaleeq text
+
+## How it works
+
+Every surah has a transcript in which each word carries its start and end time.
+While the audio plays, the app follows the position many times a second, lights
+up the word being said and scrolls to its line. Searching inside the
+translation uses the same text, so a result opens at the moment it is spoken.
+
+| Folder | What is in it |
+| --- | --- |
+| `lib/features/reader` | The word by word reader |
+| `lib/features/player` | Playback, lock screen controls and the mini player |
+| `lib/features/search` | Surah search in many spellings, and search inside the text |
+| `lib/features/insights` | Listening time, streaks and favourites |
+| `lib/features/scenes` | The moving backgrounds and their sound |
+| `lib/core` | Theme, settings and the optional Firebase parts |
+| `assets/data/surahs.json` | The 114 surahs: names, meanings and other spellings |
+| `*.py` | Turn recordings into timed text for the app |
+
+Built with Flutter, [Riverpod](https://riverpod.dev) and
+[just_audio](https://pub.dev/packages/just_audio).
+
+## Build
+
+You need [Flutter](https://docs.flutter.dev/get-started/install) with Dart 3.13.7
+or newer. Android 9 and up; for iOS, choose your own team in Xcode.
+
+```bash
+git clone https://github.com/teamsazen/urdu-audio-quran.git
+cd urdu-audio-quran
+flutter pub get
+flutter test
+flutter run
+```
+
+Firebase is optional and not set up here, so analytics, push messages and online
+sync are off. To use your own project, run `flutterfire configure` and deploy
+`firestore.rules`.
+
+`flutter test tool/render_screens_test.dart` renders the screens to `build/previews/`.
 
 ## Audio and text
 
@@ -46,22 +101,9 @@ To build with your own content, use recordings you have the right to use:
 Backgrounds are optional: `rain` and `birds`, each as `.mp4`, `.jpg` and `.m4a`,
 in `assets/scenes/`. Git ignores all of these files, so they stay on your computer.
 
-## Build
+## Website
 
-You need [Flutter](https://docs.flutter.dev/get-started/install) with Dart 3.13.7
-or newer. Android 9 and up; for iOS, choose your own team in Xcode.
-
-```bash
-flutter pub get
-flutter test
-flutter run
-```
-
-Firebase is optional and not set up here, so analytics, push messages and online
-sync are off. To use your own project, run `flutterfire configure` and deploy
-`firestore.rules`.
-
-`flutter test tool/render_screens_test.dart` renders the screens to `build/previews/`.
+[urduquran.teamsazen.com](https://urduquran.teamsazen.com) shows what the app does.
 
 ## Privacy
 
@@ -88,3 +130,9 @@ the [branding policy](BRANDING.md). Third-party content keeps its own terms.
 
 Corrections, tested fixes and clear improvements are welcome. Please read
 [CONTRIBUTING.md](CONTRIBUTING.md) first.
+
+## More from us
+
+[Rafeeq](https://github.com/teamsazen/rafeeq) ·
+[Asma'ul Husna: 99 Names](https://github.com/teamsazen/asmaulhusna) ·
+[FajrBuddy](https://github.com/teamsazen/fajrbuddy)
