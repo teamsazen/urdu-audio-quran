@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#FFFFFF</color>
+    <!-- The app's emerald accent, for notification icons. -->
+    <color name="notification_accent">#0E6B52</color>
+</resources>

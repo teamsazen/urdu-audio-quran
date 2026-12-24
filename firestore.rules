@@ -1,0 +1,73 @@
+rules_version = '2';
+
+// Deny by default. Each anonymous user may touch only their own records, with
+// exactly the fields the app writes, timestamps set by the server, and nothing
+// listable. App Check enforcement (in the console) adds the device check.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isOwner(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+
+    // A messaging token, or null when the device has none yet.
+    function validFcm(data) {
+      return data.fcm == null || (data.fcm is string && data.fcm.size() > 0 && data.fcm.size() <= 4096);
+    }
+
+    // Install details, written once when the user is created and never after.
+    function validInstall(data) {
+      return data.platform in ['android', 'ios']
+        && (!('appVersion' in data) || (data.appVersion is string && data.appVersion.size() <= 32))
+        && (!('buildNumber' in data) || (data.buildNumber is string && data.buildNumber.size() <= 16))
+        && (!('osVersion' in data) || (data.osVersion is string && data.osVersion.size() <= 32));
+    }
+
+    // users/{uid}: id, fcm, createdAt, updatedAt, plus the install details.
+    match /users/{uid} {
+      allow get: if isOwner(uid);
+
+      allow create: if isOwner(uid)
+        && request.resource.data.keys().hasOnly(['id', 'fcm', 'createdAt', 'updatedAt', 'appVersion', 'buildNumber', 'platform', 'osVersion'])
+        && request.resource.data.keys().hasAll(['id', 'fcm', 'createdAt', 'updatedAt', 'platform'])
+        && validInstall(request.resource.data)
+        && request.resource.data.id == uid
+        && validFcm(request.resource.data)
+        && request.resource.data.createdAt == request.time
+        && request.resource.data.updatedAt == request.time;
+
+      // Only the token may change, and updatedAt with it.
+      allow update: if isOwner(uid)
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['fcm', 'updatedAt'])
+        && validFcm(request.resource.data)
+        && request.resource.data.updatedAt == request.time;
+
+      allow list, delete: if false;
+
+      // users/{uid}/insights/stats: the Online sync backup.
+      match /insights/{doc} {
+        allow get: if isOwner(uid) && doc == 'stats';
+
+        allow create, update: if isOwner(uid)
+          && doc == 'stats'
+          && request.resource.data.keys().hasOnly(['stats', 'syncedAt'])
+          && request.resource.data.keys().hasAll(['stats', 'syncedAt'])
+          && request.resource.data.stats is map
+          && request.resource.data.stats.keys().hasOnly(['d', 's', 'c', 'h', 'n', 'since'])
+          && request.resource.data.stats.d is map
+          && request.resource.data.stats.s is map
+          && request.resource.data.stats.c is map
+          && request.resource.data.stats.h is list
+          && request.resource.data.stats.h.size() == 24
+          && request.resource.data.stats.n is int
+          && request.resource.data.syncedAt == request.time;
+
+        allow list, delete: if false;
+      }
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

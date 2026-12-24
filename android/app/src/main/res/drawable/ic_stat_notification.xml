@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Notification icon: headphones around an open book (the logo, simplified).
+     Same drawing as notificationGlyph() in tool/render_app_icon_test.dart. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Headband -->
+    <path
+        android:pathData="M3.6,14 A8.4,8.4 0 0,1 20.4,14"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.9"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <!-- Ear cups -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M3.4,12.4 h0.6 a1.6,1.6 0 0 1 1.6,1.6 v4.2 a1.6,1.6 0 0 1 -1.6,1.6 h-0.6 a1.6,1.6 0 0 1 -1.6,-1.6 v-4.2 a1.6,1.6 0 0 1 1.6,-1.6 z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M20,12.4 h0.6 a1.6,1.6 0 0 1 1.6,1.6 v4.2 a1.6,1.6 0 0 1 -1.6,1.6 h-0.6 a1.6,1.6 0 0 1 -1.6,-1.6 v-4.2 a1.6,1.6 0 0 1 1.6,-1.6 z" />
+    <!-- Open book -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M11.55,20.6 C9.8,19.3 7.7,19 6.7,19.3 L6.7,12.6 C7.9,12.1 9.8,12.5 11.55,14 Z M12.45,20.6 C14.2,19.3 16.3,19 17.3,19.3 L17.3,12.6 C16.1,12.1 14.2,12.5 12.45,14 Z" />
+</vector>

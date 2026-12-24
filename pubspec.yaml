@@ -1,0 +1,98 @@
+name: urdu_audio_quran
+description: "Urdu Quran audio with word-by-word transcription"
+publish_to: 'none'
+
+version: 1.1.0+5
+
+environment:
+  sdk: ^3.13.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  audio_session: ^0.2.4
+  flutter_animate: ^4.5.2
+  flutter_riverpod: ^3.5.0
+  just_audio: ^0.10.6
+  just_audio_background: ^0.0.1-beta.17
+  scrollable_positioned_list: ^0.3.8
+  shared_preferences: ^2.5.6
+  url_launcher: ^6.3.3
+  package_info_plus: ^10.2.2
+  cupertino_icons: ^2.0.0
+  in_app_update_flutter: ^4.1.3
+  firebase_core: ^5.2.0
+  firebase_analytics: ^13.1.0
+  firebase_auth: ^7.1.0
+  cloud_firestore: ^7.2.0
+  firebase_messaging: ^17.1.0
+  firebase_app_check: ^0.5.2
+  flutter_local_notifications: ^22.3.3
+  device_info_plus: ^13.3.0
+  video_player: ^2.14.1
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+  flutter_native_splash: ^2.4.8
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/data/
+    - assets/data/transcripts/
+    - assets/brand/
+    # Background scenes for the reader: looping video, poster and sound.
+    # Not in this repository; without them a scene is a plain dark tint.
+    - assets/scenes/
+    # Icons for the "Our other apps" sheet in Settings.
+    - assets/other_apps/
+    # Not in this repository: add your own (see "Audio and text" in the README).
+    # 114 narrated surahs (001.mp3 … 114.mp3), bundled for fully offline playback.
+    # iOS only: Android ships them in an install-time asset pack (android/audio_pack),
+    # since the Play base module is capped at 200 MB.
+    - path: audio/
+      platforms: [ios]
+
+  fonts:
+    # Same Latin face as Rafeeq, so the two apps feel like one family.
+    - family: GoogleSans
+      fonts:
+        - asset: assets/fonts/GoogleSans-Regular.ttf
+    - family: Jameel Noori Nastaleeq
+      fonts:
+        - asset: assets/fonts/JameelNooriNastaleeq.ttf
+    # Huroof-e-muqatta'at (الٓمّٓ، حٰمٓ…) as written in the Indo-Pak mushaf:
+    # Nastaleeq can't place their marks, so only those words use this face.
+    - family: PDMS Saleem Quran
+      fonts:
+        - asset: assets/fonts/PDMSSaleemQuran.ttf
+    # Calligraphic surah names: the text "surah067" renders as Al-Mulk's name.
+    - family: Surah Names
+      fonts:
+        - asset: assets/fonts/SurahNameV2.ttf
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  remove_alpha_ios: true
+  # Rendered by tool/render_app_icon_test.dart: the logo on the "mint glow".
+  image_path: design/app_icon/icon.png
+  adaptive_icon_background: design/app_icon/icon_background.png
+  adaptive_icon_foreground: design/app_icon/icon_foreground.png
+  # Android 13+ themed icons: the notification glyph, tinted by the wallpaper.
+  adaptive_icon_monochrome: design/app_icon/icon_monochrome.png
+
+flutter_native_splash:
+  # Plain app background only: the logo assembles itself in the Flutter splash
+  # (book rises, headphones settle on it), so the system splash shows no image.
+  color: "#F5F1E8"
+  color_dark: "#12110F"
+  android_12:
+    color: "#F5F1E8"
+    color_dark: "#12110F"
+    # Transparent, so Android 12+ doesn't flash the launcher icon first.
+    image: assets/brand/splash_blank.png
+    image_dark: assets/brand/splash_blank.png
