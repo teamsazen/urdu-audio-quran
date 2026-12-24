@@ -144,7 +144,7 @@ Free and open source, with no ads.
       <b>Quran &amp; Prayer Times</b><br><br>
       Quran, prayer times with adhan, Qibla and Hijri calendar<br><br>
       <sub>SOURCE CODE</sub><br>
-      <a href="https://github.com/teamsazen/rafeeq/tree/main/android"><img src="https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white" alt="Android source code"></a> <a href="https://github.com/teamsazen/rafeeq/tree/main/ios"><img src="https://img.shields.io/badge/iOS-000000?logo=apple&logoColor=white" alt="iOS source code"></a><br><br>
+      <a href="https://github.com/teamsazen/rafeeq/tree/main/android"><img src="https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white" alt="Android source code"></a> <a href="https://github.com/teamsazen/rafeeq/tree/main/ios"><img src="https://img.shields.io/badge/iOS-0A84FF?logo=apple&logoColor=white" alt="iOS source code"></a><br><br>
       <sub>GET THE APP</sub><br>
       <a href="https://play.google.com/store/apps/details?id=com.satechdev.rafeeqapp"><img src=".github/readme/google-play.svg" alt="Rafeeq on Google Play" width="112"></a> <a href="https://rafeeq.teamsazen.com"><img src=".github/readme/website.svg" alt="Rafeeq website" width="112"></a>
       <br><br>
@@ -168,7 +168,7 @@ Free and open source, with no ads.
       <b>Mission Alarms</b><br><br>
       A Fajr alarm that stops only when you are truly awake<br><br>
       <sub>SOURCE CODE</sub><br>
-      <a href="https://github.com/teamsazen/fajrbuddy/tree/main/ios"><img src="https://img.shields.io/badge/iOS-000000?logo=apple&logoColor=white" alt="iOS source code"></a><br><br>
+      <a href="https://github.com/teamsazen/fajrbuddy/tree/main/ios"><img src="https://img.shields.io/badge/iOS-0A84FF?logo=apple&logoColor=white" alt="iOS source code"></a><br><br>
       <sub>Source code only for now</sub>
       <br><br>
     </td>
