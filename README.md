@@ -138,25 +138,39 @@ Free and open source, with no ads.
 <table>
   <tr>
     <td align="center" valign="top" width="33%">
-      <a href="https://github.com/teamsazen/rafeeq"><img src=".github/readme/apps/rafeeq.png" alt="Rafeeq app icon" width="96" height="96"></a><br>
+      <br>
+      <a href="https://github.com/teamsazen/rafeeq"><img src=".github/readme/apps/rafeeq.png" alt="Rafeeq app icon" width="96" height="96"></a><br><br>
       <a href="https://github.com/teamsazen/rafeeq"><b>Rafeeq</b></a><br>
       <b>Quran &amp; Prayer Times</b><br><br>
       Quran, prayer times with adhan, Qibla and Hijri calendar<br><br>
-      <sub>Android · iOS</sub>
+      <sub>SOURCE CODE</sub><br>
+      <a href="https://github.com/teamsazen/rafeeq/tree/main/android"><img src="https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white" alt="Android source code"></a> <a href="https://github.com/teamsazen/rafeeq/tree/main/ios"><img src="https://img.shields.io/badge/iOS-000000?logo=apple&logoColor=white" alt="iOS source code"></a><br><br>
+      <sub>GET THE APP</sub><br>
+      <a href="https://play.google.com/store/apps/details?id=com.satechdev.rafeeqapp"><img src=".github/readme/google-play.svg" alt="Rafeeq on Google Play" width="112"></a> <a href="https://rafeeq.teamsazen.com"><img src=".github/readme/website.svg" alt="Rafeeq website" width="112"></a>
+      <br><br>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="https://github.com/teamsazen/asmaulhusna"><img src=".github/readme/apps/asmaulhusna.png" alt="Asma'ul Husna app icon" width="96" height="96"></a><br>
+      <br>
+      <a href="https://github.com/teamsazen/asmaulhusna"><img src=".github/readme/apps/asmaulhusna.png" alt="Asma'ul Husna app icon" width="96" height="96"></a><br><br>
       <a href="https://github.com/teamsazen/asmaulhusna"><b>Asma'ul Husna</b></a><br>
       <b>99 Names</b><br><br>
       Learn the 99 Names of Allah with flashcards and tasbih<br><br>
-      <sub>Android</sub>
+      <sub>SOURCE CODE</sub><br>
+      <a href="https://github.com/teamsazen/asmaulhusna/tree/main/native"><img src="https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white" alt="Android source code"></a><br><br>
+      <sub>GET THE APP</sub><br>
+      <a href="https://play.google.com/store/apps/details?id=com.muzamil.asmaulhusna"><img src=".github/readme/google-play.svg" alt="Asma'ul Husna on Google Play" width="112"></a> <a href="https://asmaulhusna.teamsazen.com"><img src=".github/readme/website.svg" alt="Asma'ul Husna website" width="112"></a>
+      <br><br>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="https://github.com/teamsazen/fajrbuddy"><img src=".github/readme/apps/fajrbuddy.png" alt="FajrBuddy app icon" width="96" height="96"></a><br>
+      <br>
+      <a href="https://github.com/teamsazen/fajrbuddy"><img src=".github/readme/apps/fajrbuddy.png" alt="FajrBuddy app icon" width="96" height="96"></a><br><br>
       <a href="https://github.com/teamsazen/fajrbuddy"><b>FajrBuddy</b></a><br>
       <b>Mission Alarms</b><br><br>
       A Fajr alarm that stops only when you are truly awake<br><br>
-      <sub>iPhone</sub>
+      <sub>SOURCE CODE</sub><br>
+      <a href="https://github.com/teamsazen/fajrbuddy/tree/main/ios"><img src="https://img.shields.io/badge/iOS-000000?logo=apple&logoColor=white" alt="iOS source code"></a><br><br>
+      <sub>Source code only for now</sub>
+      <br><br>
     </td>
   </tr>
 </table>
