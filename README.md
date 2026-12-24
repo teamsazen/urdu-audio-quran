@@ -143,8 +143,8 @@ Free and open source, with no ads.
       <a href="https://github.com/teamsazen/rafeeq"><b>Rafeeq</b></a><br>
       <b>Quran &amp; Prayer Times</b><br><br>
       Quran, prayer times with adhan, Qibla and Hijri calendar<br><br>
-      Source code&nbsp;&nbsp;&nbsp;<a href="https://github.com/teamsazen/rafeeq/tree/main/android"><img src=".github/readme/icons/android.svg" alt="Rafeeq Android source code" title="Rafeeq Android source code" width="30" height="30" align="middle"></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/teamsazen/rafeeq/tree/main/ios"><img src=".github/readme/icons/apple.svg" alt="Rafeeq iOS source code" title="Rafeeq iOS source code" width="30" height="30" align="middle"></a><br><br>
-      Links&nbsp;&nbsp;&nbsp;<a href="https://play.google.com/store/apps/details?id=com.satechdev.rafeeqapp"><img src=".github/readme/icons/google-play.svg" alt="Rafeeq on Google Play" title="Rafeeq on Google Play" width="30" height="30" align="middle"></a>&nbsp;&nbsp;&nbsp;<a href="https://rafeeq.teamsazen.com"><img src=".github/readme/icons/website.svg" alt="Rafeeq website" title="Rafeeq website" width="30" height="30" align="middle"></a>
+      Source code&nbsp;&nbsp;&nbsp;<a href="https://github.com/teamsazen/rafeeq/tree/main/android"><img src=".github/readme/icons/android.svg" alt="Rafeeq Android source code" title="Rafeeq Android source code" width="30" height="30" align="absmiddle"></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/teamsazen/rafeeq/tree/main/ios"><img src=".github/readme/icons/apple.svg" alt="Rafeeq iOS source code" title="Rafeeq iOS source code" width="30" height="30" align="absmiddle"></a><br><br>
+      Links&nbsp;&nbsp;&nbsp;<a href="https://play.google.com/store/apps/details?id=com.satechdev.rafeeqapp"><img src=".github/readme/icons/google-play.svg" alt="Rafeeq on Google Play" title="Rafeeq on Google Play" width="30" height="30" align="absmiddle"></a>&nbsp;&nbsp;&nbsp;<a href="https://rafeeq.teamsazen.com"><img src=".github/readme/icons/website.svg" alt="Rafeeq website" title="Rafeeq website" width="30" height="30" align="absmiddle"></a>
       <br><br>
     </td>
     <td align="center" valign="top" width="33%">
@@ -153,8 +153,8 @@ Free and open source, with no ads.
       <a href="https://github.com/teamsazen/asmaulhusna"><b>Asma'ul Husna</b></a><br>
       <b>99 Names</b><br><br>
       Learn the 99 Names of Allah with flashcards and tasbih<br><br>
-      Source code&nbsp;&nbsp;&nbsp;<a href="https://github.com/teamsazen/asmaulhusna/tree/main/native"><img src=".github/readme/icons/android.svg" alt="Asma'ul Husna Android source code" title="Asma'ul Husna Android source code" width="30" height="30" align="middle"></a><br><br>
-      Links&nbsp;&nbsp;&nbsp;<a href="https://play.google.com/store/apps/details?id=com.muzamil.asmaulhusna"><img src=".github/readme/icons/google-play.svg" alt="Asma'ul Husna on Google Play" title="Asma'ul Husna on Google Play" width="30" height="30" align="middle"></a>&nbsp;&nbsp;&nbsp;<a href="https://asmaulhusna.teamsazen.com"><img src=".github/readme/icons/website.svg" alt="Asma'ul Husna website" title="Asma'ul Husna website" width="30" height="30" align="middle"></a>
+      Source code&nbsp;&nbsp;&nbsp;<a href="https://github.com/teamsazen/asmaulhusna/tree/main/native"><img src=".github/readme/icons/android.svg" alt="Asma'ul Husna Android source code" title="Asma'ul Husna Android source code" width="30" height="30" align="absmiddle"></a><br><br>
+      Links&nbsp;&nbsp;&nbsp;<a href="https://play.google.com/store/apps/details?id=com.muzamil.asmaulhusna"><img src=".github/readme/icons/google-play.svg" alt="Asma'ul Husna on Google Play" title="Asma'ul Husna on Google Play" width="30" height="30" align="absmiddle"></a>&nbsp;&nbsp;&nbsp;<a href="https://asmaulhusna.teamsazen.com"><img src=".github/readme/icons/website.svg" alt="Asma'ul Husna website" title="Asma'ul Husna website" width="30" height="30" align="absmiddle"></a>
       <br><br>
     </td>
     <td align="center" valign="top" width="33%">
@@ -163,8 +163,8 @@ Free and open source, with no ads.
       <a href="https://github.com/teamsazen/fajrbuddy"><b>FajrBuddy</b></a><br>
       <b>Mission Alarms</b><br><br>
       A Fajr alarm that stops only when you are truly awake<br><br>
-      Source code&nbsp;&nbsp;&nbsp;<a href="https://github.com/teamsazen/fajrbuddy/tree/main/ios"><img src=".github/readme/icons/apple.svg" alt="FajrBuddy iOS source code" title="FajrBuddy iOS source code" width="30" height="30" align="middle"></a><br><br>
-      Source code only for now
+      Source code&nbsp;&nbsp;&nbsp;<a href="https://github.com/teamsazen/fajrbuddy/tree/main/ios"><img src=".github/readme/icons/apple.svg" alt="FajrBuddy iOS source code" title="FajrBuddy iOS source code" width="30" height="30" align="absmiddle"></a><br><br>
+      Not on the App Store yet
       <br><br>
     </td>
   </tr>
